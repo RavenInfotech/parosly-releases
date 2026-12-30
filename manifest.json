@@ -1,4 +1,210 @@
 {
   "schemaVersion": 1,
-  "apps": {}
+  "apps": {
+    "serve": {
+      "android": {
+        "latest": {
+          "version": "1.0.0",
+          "build": 2,
+          "minSupportedBuild": 0,
+          "releaseNotes": "",
+          "filename": "Serve-1.0.0.apk",
+          "url": "https://github.com/RavenInfotech/rasoi360-releases/releases/download/test-serve-1.0.0-b2/Serve-1.0.0.apk",
+          "sizeBytes": 59494807,
+          "sha256": "e873d3224ba3b9736c46dee689a719606227176cf448e9cd191e332261c288f4",
+          "publishedAt": "2026-12-30T05:48:59.854Z",
+          "halted": false
+        },
+        "history": [
+          {
+            "version": "1.0.0",
+            "build": 2,
+            "minSupportedBuild": 0,
+            "releaseNotes": "",
+            "filename": "Serve-1.0.0.apk",
+            "url": "https://github.com/RavenInfotech/rasoi360-releases/releases/download/test-serve-1.0.0-b2/Serve-1.0.0.apk",
+            "sizeBytes": 59494807,
+            "sha256": "e873d3224ba3b9736c46dee689a719606227176cf448e9cd191e332261c288f4",
+            "publishedAt": "2026-12-30T05:48:59.854Z",
+            "halted": false
+          }
+        ]
+      }
+    },
+    "counter": {
+      "android": {
+        "latest": {
+          "version": "1.0.0",
+          "build": 2,
+          "minSupportedBuild": 0,
+          "releaseNotes": "",
+          "filename": "Counter-1.0.0.apk",
+          "url": "https://github.com/RavenInfotech/rasoi360-releases/releases/download/test-counter-1.0.0-b2/Counter-1.0.0.apk",
+          "sizeBytes": 59975711,
+          "sha256": "ed5eac958ab99cd238e237cea279de69abfd0f70d2f26ae9ca4c406067b5db3b",
+          "publishedAt": "2026-12-30T05:49:31.239Z",
+          "halted": false
+        },
+        "history": [
+          {
+            "version": "1.0.0",
+            "build": 2,
+            "minSupportedBuild": 0,
+            "releaseNotes": "",
+            "filename": "Counter-1.0.0.apk",
+            "url": "https://github.com/RavenInfotech/rasoi360-releases/releases/download/test-counter-1.0.0-b2/Counter-1.0.0.apk",
+            "sizeBytes": 59975711,
+            "sha256": "ed5eac958ab99cd238e237cea279de69abfd0f70d2f26ae9ca4c406067b5db3b",
+            "publishedAt": "2026-12-30T05:49:31.239Z",
+            "halted": false
+          }
+        ]
+      },
+      "windows": {
+        "latest": {
+          "version": "1.0.0",
+          "build": 2,
+          "minSupportedBuild": 0,
+          "releaseNotes": "",
+          "filename": "Counter-Setup-1.0.0.exe",
+          "url": "https://github.com/RavenInfotech/rasoi360-releases/releases/download/test-counter-1.0.0-b2/Counter-Setup-1.0.0.exe",
+          "sizeBytes": 12715482,
+          "sha256": "1420fb4a2d821db8ca5723500597e6100de48ab6a9d6ae026a06f36ac141f88f",
+          "publishedAt": "2026-12-30T05:49:31.655Z",
+          "halted": false
+        },
+        "history": [
+          {
+            "version": "1.0.0",
+            "build": 2,
+            "minSupportedBuild": 0,
+            "releaseNotes": "",
+            "filename": "Counter-Setup-1.0.0.exe",
+            "url": "https://github.com/RavenInfotech/rasoi360-releases/releases/download/test-counter-1.0.0-b2/Counter-Setup-1.0.0.exe",
+            "sizeBytes": 12715482,
+            "sha256": "1420fb4a2d821db8ca5723500597e6100de48ab6a9d6ae026a06f36ac141f88f",
+            "publishedAt": "2026-12-30T05:49:31.655Z",
+            "halted": false
+          }
+        ]
+      }
+    },
+    "kitchen": {
+      "android": {
+        "latest": {
+          "version": "1.0.0",
+          "build": 2,
+          "minSupportedBuild": 0,
+          "releaseNotes": "",
+          "filename": "Kitchen-1.0.0.apk",
+          "url": "https://github.com/RavenInfotech/rasoi360-releases/releases/download/test-kitchen-1.0.0-b2/Kitchen-1.0.0.apk",
+          "sizeBytes": 58764495,
+          "sha256": "b9063a92ebf2fe4f0b6f87f9d6274de0093a01a5a65929c32094893b2bcd2ada",
+          "publishedAt": "2026-12-30T05:50:51.746Z",
+          "halted": false
+        },
+        "history": [
+          {
+            "version": "1.0.0",
+            "build": 2,
+            "minSupportedBuild": 0,
+            "releaseNotes": "",
+            "filename": "Kitchen-1.0.0.apk",
+            "url": "https://github.com/RavenInfotech/rasoi360-releases/releases/download/test-kitchen-1.0.0-b2/Kitchen-1.0.0.apk",
+            "sizeBytes": 58764495,
+            "sha256": "b9063a92ebf2fe4f0b6f87f9d6274de0093a01a5a65929c32094893b2bcd2ada",
+            "publishedAt": "2026-12-30T05:50:51.746Z",
+            "halted": false
+          }
+        ]
+      },
+      "windows": {
+        "latest": {
+          "version": "1.0.0",
+          "build": 2,
+          "minSupportedBuild": 0,
+          "releaseNotes": "",
+          "filename": "Kitchen-Setup-1.0.0.exe",
+          "url": "https://github.com/RavenInfotech/rasoi360-releases/releases/download/test-kitchen-1.0.0-b2/Kitchen-Setup-1.0.0.exe",
+          "sizeBytes": 12597668,
+          "sha256": "3025674d05533e40c12cc13cf7b4ccce4eab04378323b014cb2118528fa83a6c",
+          "publishedAt": "2026-12-30T05:50:52.195Z",
+          "halted": false
+        },
+        "history": [
+          {
+            "version": "1.0.0",
+            "build": 2,
+            "minSupportedBuild": 0,
+            "releaseNotes": "",
+            "filename": "Kitchen-Setup-1.0.0.exe",
+            "url": "https://github.com/RavenInfotech/rasoi360-releases/releases/download/test-kitchen-1.0.0-b2/Kitchen-Setup-1.0.0.exe",
+            "sizeBytes": 12597668,
+            "sha256": "3025674d05533e40c12cc13cf7b4ccce4eab04378323b014cb2118528fa83a6c",
+            "publishedAt": "2026-12-30T05:50:52.195Z",
+            "halted": false
+          }
+        ]
+      }
+    },
+    "console": {
+      "android": {
+        "latest": {
+          "version": "1.0.0",
+          "build": 2,
+          "minSupportedBuild": 0,
+          "releaseNotes": "",
+          "filename": "Console-1.0.0.apk",
+          "url": "https://github.com/RavenInfotech/rasoi360-releases/releases/download/test-console-1.0.0-b2/Console-1.0.0.apk",
+          "sizeBytes": 62353059,
+          "sha256": "4e9f70d04df64117f958163dc633aa549b6ad62ace5239a2b47fcb6fc058009c",
+          "publishedAt": "2026-12-30T05:52:47.596Z",
+          "halted": false
+        },
+        "history": [
+          {
+            "version": "1.0.0",
+            "build": 2,
+            "minSupportedBuild": 0,
+            "releaseNotes": "",
+            "filename": "Console-1.0.0.apk",
+            "url": "https://github.com/RavenInfotech/rasoi360-releases/releases/download/test-console-1.0.0-b2/Console-1.0.0.apk",
+            "sizeBytes": 62353059,
+            "sha256": "4e9f70d04df64117f958163dc633aa549b6ad62ace5239a2b47fcb6fc058009c",
+            "publishedAt": "2026-12-30T05:52:47.596Z",
+            "halted": false
+          }
+        ]
+      },
+      "windows": {
+        "latest": {
+          "version": "1.0.0",
+          "build": 2,
+          "minSupportedBuild": 0,
+          "releaseNotes": "",
+          "filename": "Console-Setup-1.0.0.exe",
+          "url": "https://github.com/RavenInfotech/rasoi360-releases/releases/download/test-console-1.0.0-b2/Console-Setup-1.0.0.exe",
+          "sizeBytes": 12951633,
+          "sha256": "4df63ff7c00ba3cd29fa2356371fd9a282825df16916e769bc17b251b06d38da",
+          "publishedAt": "2026-12-30T05:52:48.367Z",
+          "halted": false
+        },
+        "history": [
+          {
+            "version": "1.0.0",
+            "build": 2,
+            "minSupportedBuild": 0,
+            "releaseNotes": "",
+            "filename": "Console-Setup-1.0.0.exe",
+            "url": "https://github.com/RavenInfotech/rasoi360-releases/releases/download/test-console-1.0.0-b2/Console-Setup-1.0.0.exe",
+            "sizeBytes": 12951633,
+            "sha256": "4df63ff7c00ba3cd29fa2356371fd9a282825df16916e769bc17b251b06d38da",
+            "publishedAt": "2026-12-30T05:52:48.367Z",
+            "halted": false
+          }
+        ]
+      }
+    }
+  },
+  "updatedAt": "2026-12-30T05:52:48.367Z"
 }
