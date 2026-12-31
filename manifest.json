@@ -174,7 +174,65 @@
           }
         ]
       }
+    },
+    "kitchen": {
+      "android": {
+        "latest": {
+          "version": "1.0.1",
+          "build": 4,
+          "minSupportedBuild": 0,
+          "releaseNotes": "First release: works on phones, tablets and Windows, with a Print KOT button on every ticket.",
+          "filename": "Kitchen-1.0.1.apk",
+          "url": "https://github.com/RavenInfotech/parosly-releases/releases/download/kitchen-1.0.1-b4/Kitchen-1.0.1.apk",
+          "sizeBytes": 65016802,
+          "sha256": "33e6b101af16ed25dbb99e68493dae59d4d36a94062f34e395d662d09e3faf17",
+          "publishedAt": "2026-12-31T15:09:16.774Z",
+          "halted": false
+        },
+        "history": [
+          {
+            "version": "1.0.1",
+            "build": 4,
+            "minSupportedBuild": 0,
+            "releaseNotes": "First release: works on phones, tablets and Windows, with a Print KOT button on every ticket.",
+            "filename": "Kitchen-1.0.1.apk",
+            "url": "https://github.com/RavenInfotech/parosly-releases/releases/download/kitchen-1.0.1-b4/Kitchen-1.0.1.apk",
+            "sizeBytes": 65016802,
+            "sha256": "33e6b101af16ed25dbb99e68493dae59d4d36a94062f34e395d662d09e3faf17",
+            "publishedAt": "2026-12-31T15:09:16.774Z",
+            "halted": false
+          }
+        ]
+      },
+      "windows": {
+        "latest": {
+          "version": "1.0.1",
+          "build": 4,
+          "minSupportedBuild": 0,
+          "releaseNotes": "First release: works on phones, tablets and Windows, with a Print KOT button on every ticket.",
+          "filename": "Kitchen-Setup-1.0.1.exe",
+          "url": "https://github.com/RavenInfotech/parosly-releases/releases/download/kitchen-1.0.1-b4/Kitchen-Setup-1.0.1.exe",
+          "sizeBytes": 15152167,
+          "sha256": "a71e7cd0835a6414edf9cf9c4ead451e6c363f6c4bad11812e31fd659ba54c39",
+          "publishedAt": "2026-12-31T15:09:16.960Z",
+          "halted": false
+        },
+        "history": [
+          {
+            "version": "1.0.1",
+            "build": 4,
+            "minSupportedBuild": 0,
+            "releaseNotes": "First release: works on phones, tablets and Windows, with a Print KOT button on every ticket.",
+            "filename": "Kitchen-Setup-1.0.1.exe",
+            "url": "https://github.com/RavenInfotech/parosly-releases/releases/download/kitchen-1.0.1-b4/Kitchen-Setup-1.0.1.exe",
+            "sizeBytes": 15152167,
+            "sha256": "a71e7cd0835a6414edf9cf9c4ead451e6c363f6c4bad11812e31fd659ba54c39",
+            "publishedAt": "2026-12-31T15:09:16.960Z",
+            "halted": false
+          }
+        ]
+      }
     }
   },
-  "updatedAt": "2026-12-31T15:03:10.288Z"
+  "updatedAt": "2026-12-31T15:09:16.960Z"
 }
