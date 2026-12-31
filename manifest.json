@@ -1,4 +1,64 @@
 {
   "schemaVersion": 1,
-  "apps": {}
+  "apps": {
+    "serve": {
+      "android": {
+        "latest": {
+          "version": "1.0.1",
+          "build": 3,
+          "minSupportedBuild": 0,
+          "releaseNotes": "First release: take orders at the table, move and merge tables, and get alerts when food is ready.",
+          "filename": "Serve-1.0.1.apk",
+          "url": "https://github.com/RavenInfotech/parosly-releases/releases/download/serve-1.0.1-b3/Serve-1.0.1.apk",
+          "sizeBytes": 59882030,
+          "sha256": "14219d71efaa017add422204e5fccd49b30352416ab3f2f373eae66c2374a7bd",
+          "publishedAt": "2026-12-31T14:57:49.917Z",
+          "halted": false
+        },
+        "history": [
+          {
+            "version": "1.0.1",
+            "build": 3,
+            "minSupportedBuild": 0,
+            "releaseNotes": "First release: take orders at the table, move and merge tables, and get alerts when food is ready.",
+            "filename": "Serve-1.0.1.apk",
+            "url": "https://github.com/RavenInfotech/parosly-releases/releases/download/serve-1.0.1-b3/Serve-1.0.1.apk",
+            "sizeBytes": 59882030,
+            "sha256": "14219d71efaa017add422204e5fccd49b30352416ab3f2f373eae66c2374a7bd",
+            "publishedAt": "2026-12-31T14:57:49.917Z",
+            "halted": false
+          }
+        ]
+      },
+      "windows": {
+        "latest": {
+          "version": "1.0.1",
+          "build": 3,
+          "minSupportedBuild": 0,
+          "releaseNotes": "First release: take orders at the table, move and merge tables, and get alerts when food is ready.",
+          "filename": "Serve-Setup-1.0.1.exe",
+          "url": "https://github.com/RavenInfotech/parosly-releases/releases/download/serve-1.0.1-b3/Serve-Setup-1.0.1.exe",
+          "sizeBytes": 14595121,
+          "sha256": "3232fa1e9ccc511cff18423759221bbaf5daef99c6bde59df84035de8d08202a",
+          "publishedAt": "2026-12-31T14:57:50.052Z",
+          "halted": false
+        },
+        "history": [
+          {
+            "version": "1.0.1",
+            "build": 3,
+            "minSupportedBuild": 0,
+            "releaseNotes": "First release: take orders at the table, move and merge tables, and get alerts when food is ready.",
+            "filename": "Serve-Setup-1.0.1.exe",
+            "url": "https://github.com/RavenInfotech/parosly-releases/releases/download/serve-1.0.1-b3/Serve-Setup-1.0.1.exe",
+            "sizeBytes": 14595121,
+            "sha256": "3232fa1e9ccc511cff18423759221bbaf5daef99c6bde59df84035de8d08202a",
+            "publishedAt": "2026-12-31T14:57:50.052Z",
+            "halted": false
+          }
+        ]
+      }
+    }
+  },
+  "updatedAt": "2026-12-31T14:57:50.052Z"
 }
