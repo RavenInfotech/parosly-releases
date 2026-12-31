@@ -58,7 +58,65 @@
           }
         ]
       }
+    },
+    "console": {
+      "android": {
+        "latest": {
+          "version": "1.0.1",
+          "build": 3,
+          "minSupportedBuild": 0,
+          "releaseNotes": "First release: manage your menu, tables, staff, reports and subscription.",
+          "filename": "Console-1.0.1.apk",
+          "url": "https://github.com/RavenInfotech/parosly-releases/releases/download/console-1.0.1-b3/Console-1.0.1.apk",
+          "sizeBytes": 63774342,
+          "sha256": "effcfe364c45800119db1a9c5b3116156d94a80a07ccf4a054293f0b8c124ed4",
+          "publishedAt": "2026-12-31T14:58:58.340Z",
+          "halted": false
+        },
+        "history": [
+          {
+            "version": "1.0.1",
+            "build": 3,
+            "minSupportedBuild": 0,
+            "releaseNotes": "First release: manage your menu, tables, staff, reports and subscription.",
+            "filename": "Console-1.0.1.apk",
+            "url": "https://github.com/RavenInfotech/parosly-releases/releases/download/console-1.0.1-b3/Console-1.0.1.apk",
+            "sizeBytes": 63774342,
+            "sha256": "effcfe364c45800119db1a9c5b3116156d94a80a07ccf4a054293f0b8c124ed4",
+            "publishedAt": "2026-12-31T14:58:58.340Z",
+            "halted": false
+          }
+        ]
+      },
+      "windows": {
+        "latest": {
+          "version": "1.0.1",
+          "build": 3,
+          "minSupportedBuild": 0,
+          "releaseNotes": "First release: manage your menu, tables, staff, reports and subscription.",
+          "filename": "Console-Setup-1.0.1.exe",
+          "url": "https://github.com/RavenInfotech/parosly-releases/releases/download/console-1.0.1-b3/Console-Setup-1.0.1.exe",
+          "sizeBytes": 14950511,
+          "sha256": "50ebf07a9726979fc47dffa5edd7e1f8cd1c6556008c32cbfbf450e8b358e113",
+          "publishedAt": "2026-12-31T14:58:58.500Z",
+          "halted": false
+        },
+        "history": [
+          {
+            "version": "1.0.1",
+            "build": 3,
+            "minSupportedBuild": 0,
+            "releaseNotes": "First release: manage your menu, tables, staff, reports and subscription.",
+            "filename": "Console-Setup-1.0.1.exe",
+            "url": "https://github.com/RavenInfotech/parosly-releases/releases/download/console-1.0.1-b3/Console-Setup-1.0.1.exe",
+            "sizeBytes": 14950511,
+            "sha256": "50ebf07a9726979fc47dffa5edd7e1f8cd1c6556008c32cbfbf450e8b358e113",
+            "publishedAt": "2026-12-31T14:58:58.500Z",
+            "halted": false
+          }
+        ]
+      }
     }
   },
-  "updatedAt": "2026-12-31T14:57:50.052Z"
+  "updatedAt": "2026-12-31T14:58:58.500Z"
 }
