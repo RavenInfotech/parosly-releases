@@ -116,7 +116,65 @@
           }
         ]
       }
+    },
+    "counter": {
+      "android": {
+        "latest": {
+          "version": "1.0.1",
+          "build": 3,
+          "minSupportedBuild": 0,
+          "releaseNotes": "First release: tables, takeaway, bills and payments, with Download PDF for every bill.",
+          "filename": "Counter-1.0.1.apk",
+          "url": "https://github.com/RavenInfotech/parosly-releases/releases/download/counter-1.0.1-b3/Counter-1.0.1.apk",
+          "sizeBytes": 66902654,
+          "sha256": "caef312693aae19f230415b58e3e532f7759b740ea0f505a5fbb9356ee080a25",
+          "publishedAt": "2026-12-31T15:03:10.112Z",
+          "halted": false
+        },
+        "history": [
+          {
+            "version": "1.0.1",
+            "build": 3,
+            "minSupportedBuild": 0,
+            "releaseNotes": "First release: tables, takeaway, bills and payments, with Download PDF for every bill.",
+            "filename": "Counter-1.0.1.apk",
+            "url": "https://github.com/RavenInfotech/parosly-releases/releases/download/counter-1.0.1-b3/Counter-1.0.1.apk",
+            "sizeBytes": 66902654,
+            "sha256": "caef312693aae19f230415b58e3e532f7759b740ea0f505a5fbb9356ee080a25",
+            "publishedAt": "2026-12-31T15:03:10.112Z",
+            "halted": false
+          }
+        ]
+      },
+      "windows": {
+        "latest": {
+          "version": "1.0.1",
+          "build": 3,
+          "minSupportedBuild": 0,
+          "releaseNotes": "First release: tables, takeaway, bills and payments, with Download PDF for every bill.",
+          "filename": "Counter-Setup-1.0.1.exe",
+          "url": "https://github.com/RavenInfotech/parosly-releases/releases/download/counter-1.0.1-b3/Counter-Setup-1.0.1.exe",
+          "sizeBytes": 15216320,
+          "sha256": "fbc524091988075710c4fd71b43071b0a9e58afc19ddfbd3603b76b59f5d8e7a",
+          "publishedAt": "2026-12-31T15:03:10.288Z",
+          "halted": false
+        },
+        "history": [
+          {
+            "version": "1.0.1",
+            "build": 3,
+            "minSupportedBuild": 0,
+            "releaseNotes": "First release: tables, takeaway, bills and payments, with Download PDF for every bill.",
+            "filename": "Counter-Setup-1.0.1.exe",
+            "url": "https://github.com/RavenInfotech/parosly-releases/releases/download/counter-1.0.1-b3/Counter-Setup-1.0.1.exe",
+            "sizeBytes": 15216320,
+            "sha256": "fbc524091988075710c4fd71b43071b0a9e58afc19ddfbd3603b76b59f5d8e7a",
+            "publishedAt": "2026-12-31T15:03:10.288Z",
+            "halted": false
+          }
+        ]
+      }
     }
   },
-  "updatedAt": "2026-12-31T14:58:58.500Z"
+  "updatedAt": "2026-12-31T15:03:10.288Z"
 }
